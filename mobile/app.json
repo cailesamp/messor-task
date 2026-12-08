@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Taskflow",
+    "slug": "taskflow-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#fafafa",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.taskflow.mobile"
+    },
+    "android": {
+      "package": "app.taskflow.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#fafafa",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
